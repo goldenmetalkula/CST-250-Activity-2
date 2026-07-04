@@ -1,0 +1,11 @@
+C:\Users\kanak\OneDrive\Desktop\2nd year work\ChessBoardClassLibrary\ChessBoardClassLibrary\bin\Debug\net10.0\ChessBoardClassLibrary.deps.json
+C:\Users\kanak\OneDrive\Desktop\2nd year work\ChessBoardClassLibrary\ChessBoardClassLibrary\bin\Debug\net10.0\ChessBoardClassLibrary.dll
+C:\Users\kanak\OneDrive\Desktop\2nd year work\ChessBoardClassLibrary\ChessBoardClassLibrary\bin\Debug\net10.0\ChessBoardClassLibrary.pdb
+C:\Users\kanak\OneDrive\Desktop\2nd year work\ChessBoardClassLibrary\ChessBoardClassLibrary\obj\Debug\net10.0\ChessBoardClassLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kanak\OneDrive\Desktop\2nd year work\ChessBoardClassLibrary\ChessBoardClassLibrary\obj\Debug\net10.0\ChessBoardClassLibrary.AssemblyInfoInputs.cache
+C:\Users\kanak\OneDrive\Desktop\2nd year work\ChessBoardClassLibrary\ChessBoardClassLibrary\obj\Debug\net10.0\ChessBoardClassLibrary.AssemblyInfo.cs
+C:\Users\kanak\OneDrive\Desktop\2nd year work\ChessBoardClassLibrary\ChessBoardClassLibrary\obj\Debug\net10.0\ChessBoardClassLibrary.csproj.CoreCompileInputs.cache
+C:\Users\kanak\OneDrive\Desktop\2nd year work\ChessBoardClassLibrary\ChessBoardClassLibrary\obj\Debug\net10.0\ChessBoardClassLibrary.dll
+C:\Users\kanak\OneDrive\Desktop\2nd year work\ChessBoardClassLibrary\ChessBoardClassLibrary\obj\Debug\net10.0\refint\ChessBoardClassLibrary.dll
+C:\Users\kanak\OneDrive\Desktop\2nd year work\ChessBoardClassLibrary\ChessBoardClassLibrary\obj\Debug\net10.0\ChessBoardClassLibrary.pdb
+C:\Users\kanak\OneDrive\Desktop\2nd year work\ChessBoardClassLibrary\ChessBoardClassLibrary\obj\Debug\net10.0\ref\ChessBoardClassLibrary.dll

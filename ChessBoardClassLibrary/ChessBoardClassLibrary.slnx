@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ChessBoardClassLibrary/ChessBoardClassLibrary.csproj" />
+  <Project Path="ChessBoardConsoleApp/ChessBoardConsoleApp.csproj" />
+  <Project Path="ChessBoardGUIApp/ChessBoardGUIApp.csproj" />
+</Solution>
